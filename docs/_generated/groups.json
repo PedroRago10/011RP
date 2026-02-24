@@ -1,0 +1,716 @@
+[
+  {
+    "group": "Admin",
+    "display": "Admin",
+    "type": "",
+    "hierarchy_levels": 3,
+    "hierarchy": [
+      "Administrador",
+      "Moderador",
+      "Suporte"
+    ]
+  },
+  {
+    "group": "Som",
+    "display": "Som",
+    "type": "",
+    "hierarchy_levels": 2,
+    "hierarchy": [
+      "Som",
+      "Admin"
+    ]
+  },
+  {
+    "group": "Vereficado",
+    "display": "Vereficado",
+    "type": "",
+    "hierarchy_levels": 2,
+    "hierarchy": [
+      "Vereficado",
+      "Admin"
+    ]
+  },
+  {
+    "group": "Buff",
+    "display": "Buff",
+    "type": "",
+    "hierarchy_levels": 1,
+    "hierarchy": [
+      "Chefe"
+    ]
+  },
+  {
+    "group": "Premium",
+    "display": "Premium",
+    "type": "",
+    "hierarchy_levels": 0,
+    "hierarchy": []
+  },
+  {
+    "group": "Bronze",
+    "display": "Bronze",
+    "type": "Premium",
+    "hierarchy_levels": 1,
+    "hierarchy": [
+      "Bronze"
+    ]
+  },
+  {
+    "group": "Prata",
+    "display": "Prata",
+    "type": "Premium",
+    "hierarchy_levels": 1,
+    "hierarchy": [
+      "Prata"
+    ]
+  },
+  {
+    "group": "Ouro",
+    "display": "Ouro",
+    "type": "Premium",
+    "hierarchy_levels": 1,
+    "hierarchy": [
+      "Ouro"
+    ]
+  },
+  {
+    "group": "Diamante",
+    "display": "Diamante",
+    "type": "Premium",
+    "hierarchy_levels": 1,
+    "hierarchy": [
+      "Diamante"
+    ]
+  },
+  {
+    "group": "Patrocinador",
+    "display": "Patrocinador",
+    "type": "Premium",
+    "hierarchy_levels": 1,
+    "hierarchy": [
+      "Patrocinador"
+    ]
+  },
+  {
+    "group": "Advogado",
+    "display": "Advogado",
+    "type": "",
+    "hierarchy_levels": 1,
+    "hierarchy": [
+      "Advogado"
+    ]
+  },
+  {
+    "group": "Juiz",
+    "display": "Juiz",
+    "type": "",
+    "hierarchy_levels": 1,
+    "hierarchy": [
+      "Juiz"
+    ]
+  },
+  {
+    "group": "Policia",
+    "display": "Policia",
+    "type": "",
+    "hierarchy_levels": 1,
+    "hierarchy": [
+      "Membro"
+    ]
+  },
+  {
+    "group": "Pcesp",
+    "display": "Policia Civil",
+    "type": "Policia",
+    "hierarchy_levels": 6,
+    "hierarchy": [
+      "Delegado",
+      "Investigador",
+      "Escrivão",
+      "Perito Criminal",
+      "Médico Legista",
+      "Auxiliar de Papiloscopista"
+    ]
+  },
+  {
+    "group": "Pmesp",
+    "display": "Policia Militar",
+    "type": "Policia",
+    "hierarchy_levels": 19,
+    "hierarchy": [
+      "Comandante Geral",
+      "Coronel",
+      "Tenente Coronel",
+      "Major",
+      "Capitão",
+      "Primeiro Tenente",
+      "Segundo Tenente",
+      "Aspirante a Oficial",
+      "Terceiro Aluno",
+      "Segundo Aluno",
+      "Primeiro Aluno",
+      "Aluno Csta",
+      "Subtenente",
+      "Primeiro Sargento",
+      "Segundo Sargento",
+      "Terceiro Sargento",
+      "Aluno Sargento",
+      "Cabo",
+      "Soldado"
+    ]
+  },
+  {
+    "group": "1BPChq",
+    "display": "Batalhão Rota",
+    "type": "Policia",
+    "hierarchy_levels": 12,
+    "hierarchy": [
+      "Coronel",
+      "Tenente Coronel",
+      "Major",
+      "Capitão",
+      "Primeiro Tenente",
+      "Segundo Tenente",
+      "Subtenente",
+      "Primeiro Sargento",
+      "Segundo Sargento",
+      "Terceiro Sargento",
+      "Cabo",
+      "Soldado"
+    ]
+  },
+  {
+    "group": "2BPChq",
+    "display": "Batalhão Anchieta",
+    "type": "Policia",
+    "hierarchy_levels": 12,
+    "hierarchy": [
+      "Coronel",
+      "Tenente Coronel",
+      "Major",
+      "Capitão",
+      "Primeiro Tenente",
+      "Segundo Tenente",
+      "Subtenente",
+      "Primeiro Sargento",
+      "Segundo Sargento",
+      "Terceiro Sargento",
+      "Cabo",
+      "Soldado"
+    ]
+  },
+  {
+    "group": "3BPChq",
+    "display": "Batalhão Humaitá",
+    "type": "Policia",
+    "hierarchy_levels": 12,
+    "hierarchy": [
+      "Coronel",
+      "Tenente Coronel",
+      "Major",
+      "Capitão",
+      "Primeiro Tenente",
+      "Segundo Tenente",
+      "Subtenente",
+      "Primeiro Sargento",
+      "Segundo Sargento",
+      "Terceiro Sargento",
+      "Cabo",
+      "Soldado"
+    ]
+  },
+  {
+    "group": "4BPChq",
+    "display": "Batalhão de Operações Especiais",
+    "type": "Policia",
+    "hierarchy_levels": 12,
+    "hierarchy": [
+      "Coronel",
+      "Tenente Coronel",
+      "Major",
+      "Capitão",
+      "Primeiro Tenente",
+      "Segundo Tenente",
+      "Subtenente",
+      "Primeiro Sargento",
+      "Segundo Sargento",
+      "Terceiro Sargento",
+      "Cabo",
+      "Soldado"
+    ]
+  },
+  {
+    "group": "Baep",
+    "display": "Batalhão de Ações Especiais de Polícia",
+    "type": "Policia",
+    "hierarchy_levels": 12,
+    "hierarchy": [
+      "Coronel",
+      "Tenente Coronel",
+      "Major",
+      "Capitão",
+      "Primeiro Tenente",
+      "Segundo Tenente",
+      "Subtenente",
+      "Primeiro Sargento",
+      "Segundo Sargento",
+      "Terceiro Sargento",
+      "Cabo",
+      "Soldado"
+    ]
+  },
+  {
+    "group": "Prf",
+    "display": "Policia Rodoviaria Federal",
+    "type": "Policia",
+    "hierarchy_levels": 19,
+    "hierarchy": [
+      "Comandante Geral",
+      "Coronel",
+      "Tenente Coronel",
+      "Major",
+      "Capitão",
+      "Primeiro Tenente",
+      "Segundo Tenente",
+      "Aspirante a Oficial",
+      "Terceiro Aluno",
+      "Segundo Aluno",
+      "Primeiro Aluno",
+      "Aluno Csta",
+      "Subtenente",
+      "Primeiro Sargento",
+      "Segundo Sargento",
+      "Terceiro Sargento",
+      "Aluno Sargento",
+      "Cabo",
+      "Soldado"
+    ]
+  },
+  {
+    "group": "Exercito",
+    "display": "Forças Armadas",
+    "type": "Gov",
+    "hierarchy_levels": 17,
+    "hierarchy": [
+      "General de Exército",
+      "General de Divisão",
+      "General de Brigada",
+      "Coronel",
+      "Tenente Coronel",
+      "Major",
+      "Capitão",
+      "Primeiro Tenente",
+      "Segundo Tenente",
+      "Aspirante à Oficial",
+      "Sub Tenente",
+      "Primeiro Sargento",
+      "Segundo Sargento",
+      "Terceiro Sargento",
+      "Cabo",
+      "Soldado",
+      "Recruta"
+    ]
+  },
+  {
+    "group": "Hospital",
+    "display": "Hospital",
+    "type": "Hospital",
+    "hierarchy_levels": 4,
+    "hierarchy": [
+      "Diretor",
+      "Medico",
+      "Paramedico",
+      "Enfermeiro"
+    ]
+  },
+  {
+    "group": "Bombeiro",
+    "display": "Bombeiro",
+    "type": "Hospital",
+    "hierarchy_levels": 4,
+    "hierarchy": [
+      "Diretor",
+      "Medico",
+      "Bombeiro",
+      "Enfermeiro"
+    ]
+  },
+  {
+    "group": "AutoSport",
+    "display": "AutoSport",
+    "type": "Mecanica",
+    "hierarchy_levels": 3,
+    "hierarchy": [
+      "Chefe",
+      "Gerente",
+      "Membro"
+    ]
+  },
+  {
+    "group": "EastCustoms",
+    "display": "EastCustoms",
+    "type": "Mecanica",
+    "hierarchy_levels": 3,
+    "hierarchy": [
+      "Chefe",
+      "Gerente",
+      "Membro"
+    ]
+  },
+  {
+    "group": "McDonalds",
+    "display": "McDonalds",
+    "type": "FastFood",
+    "hierarchy_levels": 3,
+    "hierarchy": [
+      "Chefe",
+      "Gerente",
+      "Funcionário"
+    ]
+  },
+  {
+    "group": "Makiavel",
+    "display": "Makiavel",
+    "type": "Armamento",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Hotel",
+    "display": "Hotel",
+    "type": "Armamento",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Fazenda",
+    "display": "Fazenda",
+    "type": "Armamento",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Vinhedo",
+    "display": "Vinhedo",
+    "type": "Municao",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Playboy",
+    "display": "Playboy",
+    "type": "Municao",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Cidadelider ",
+    "display": "Cidadelider ",
+    "type": "Contrabando",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Cidadetiradentes ",
+    "display": "Cidadetiradentes ",
+    "type": "Contrabando",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Motoclub",
+    "display": "Motoclub",
+    "type": "Contrabando",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Porto",
+    "display": "Porto",
+    "type": "Contrabando",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Bololo",
+    "display": "Bololo",
+    "type": "Lavagem",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Vanilla",
+    "display": "Vanilla",
+    "type": "Lavagem",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Bahamas",
+    "display": "Bahamas",
+    "type": "Lavagem",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Harmony",
+    "display": "Harmony",
+    "type": "Desmanche",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Beekers",
+    "display": "Beekers",
+    "type": "Desmanche",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Vilaprudente",
+    "display": "Vilaprudente",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Capaoredondo",
+    "display": "Capaoredondo",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Itaquera",
+    "display": "Itaquera",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Cumbica",
+    "display": "Cumbica",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "China",
+    "display": "China",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Escocia",
+    "display": "Escocia",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Turquia",
+    "display": "Turquia",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Croacia",
+    "display": "Croacia",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Franca",
+    "display": "Franca",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Israel",
+    "display": "Israel",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Brasilandia",
+    "display": "Brasilandia",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Suecia",
+    "display": "Suecia",
+    "type": "Favela",
+    "hierarchy_levels": 5,
+    "hierarchy": [
+      "Chefe",
+      "Sub-Chefe",
+      "Gerente",
+      "Conselheiro",
+      "Membro"
+    ]
+  },
+  {
+    "group": "Pcc",
+    "display": "Pcc",
+    "type": "",
+    "hierarchy_levels": 0,
+    "hierarchy": []
+  }
+]

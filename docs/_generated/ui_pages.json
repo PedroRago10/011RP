@@ -1,0 +1,254 @@
+[
+  {
+    "resource": "resources/[exclusive]/adminmenu",
+    "ui_page": "web-source/aurora.html"
+  },
+  {
+    "resource": "resources/[exclusive]/autoschool",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/badge",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/bancada",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/bank",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/barbershop",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/bennys",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/chat",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/crafting",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/garages",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/hidenfy",
+    "ui_page": "web/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/hookers",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/hud",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/initial",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/nintendo",
+    "ui_page": "html/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/pause",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/pdm",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/police",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/request",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/rojao",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/screenshot",
+    "ui_page": "dist/ui.html"
+  },
+  {
+    "resource": "resources/[exclusive]/shortcuts",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/skinshop",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/smartphone",
+    "ui_page": "index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/snp_cars",
+    "ui_page": "nui/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/snt-laundry",
+    "ui_page": "web/ui.html"
+  },
+  {
+    "resource": "resources/[exclusive]/spawn",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/survival",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/tattooshop",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[exclusive]/xsound",
+    "ui_page": "html/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/atm",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/chest",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/doors",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/dynamic",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/engine",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/extras",
+    "ui_page": "nui/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/five_orgs_v2",
+    "ui_page": "web/build/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/hoverfy",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/inspect",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/inventory",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/keyboard",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/memory",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/notebook",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/notepad",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/notify",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/notifycall",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/notifyitens",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/ph-craft",
+    "ui_page": "html/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/postit",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/propertys",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/races",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/radio",
+    "ui_page": "web/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/revistar",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/shops",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/showme",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/slotmachine",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/target",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/taskbar",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[scripts]/tencode",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/[system]/pma-voice",
+    "ui_page": "ui/index.html"
+  },
+  {
+    "resource": "resources/[system]/screenshot",
+    "ui_page": "dist/ui.html"
+  },
+  {
+    "resource": "resources/[system]/sounds",
+    "ui_page": "web-side/index.html"
+  },
+  {
+    "resource": "resources/oxmysql",
+    "ui_page": "web/build/index.html"
+  }
+]

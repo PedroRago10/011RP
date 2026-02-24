@@ -1,0 +1,834 @@
+[
+  {
+    "command": "+Carry",
+    "file": "resources/[scripts]/player/client-side/core.lua"
+  },
+  {
+    "command": "+Information",
+    "file": "resources/vrp/client/base.lua"
+  },
+  {
+    "command": "+SpaceVehicle",
+    "file": "resources/[exclusive]/hud/client-side/vehicle.lua"
+  },
+  {
+    "command": "+activeDrift",
+    "file": "resources/[exclusive]/creative/client-side/core.lua"
+  },
+  {
+    "command": "+activeNitro",
+    "file": "resources/[exclusive]/hud/client-side/vehicle.lua"
+  },
+  {
+    "command": "+adjust_heli_spotlight_brightness",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "+adjust_heli_spotlight_radius",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "+drift",
+    "file": "resources/[scripts]/admin/client-side/core.lua"
+  },
+  {
+    "command": "+entityTarget",
+    "file": "resources/[scripts]/target/client-side/core.lua"
+  },
+  {
+    "command": "+helicam_lock",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "+openLaundromat",
+    "file": "resources/[exclusive]/snt-laundry/src/main.client.lua"
+  },
+  {
+    "command": "+radiotalk",
+    "file": "resources/[system]/pma-voice/client/module/radio.lua"
+  },
+  {
+    "command": "+shortcuts",
+    "file": "resources/[exclusive]/shortcuts/client-side/core.lua"
+  },
+  {
+    "command": "-Carry",
+    "file": "resources/[scripts]/player/client-side/core.lua"
+  },
+  {
+    "command": "-Information",
+    "file": "resources/vrp/client/base.lua"
+  },
+  {
+    "command": "-SpaceVehicle",
+    "file": "resources/[exclusive]/hud/client-side/vehicle.lua"
+  },
+  {
+    "command": "-activeDrift",
+    "file": "resources/[exclusive]/creative/client-side/core.lua"
+  },
+  {
+    "command": "-activeNitro",
+    "file": "resources/[exclusive]/hud/client-side/vehicle.lua"
+  },
+  {
+    "command": "-adjust_heli_spotlight_brightness",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "-adjust_heli_spotlight_radius",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "-drift",
+    "file": "resources/[scripts]/admin/client-side/core.lua"
+  },
+  {
+    "command": "-entityTarget",
+    "file": "resources/[scripts]/target/client-side/core.lua"
+  },
+  {
+    "command": "-helicam_lock",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "-radiotalk",
+    "file": "resources/[system]/pma-voice/client/module/radio.lua"
+  },
+  {
+    "command": "-shortcuts",
+    "file": "resources/[exclusive]/shortcuts/client-side/core.lua"
+  },
+  {
+    "command": "112",
+    "file": "resources/[scripts]/player/server-side/core.lua"
+  },
+  {
+    "command": "911",
+    "file": "resources/[scripts]/player/server-side/core.lua"
+  },
+  {
+    "command": "ActiveMap",
+    "file": "resources/[exclusive]/pause/client-side/core.lua"
+  },
+  {
+    "command": "Beltz",
+    "file": "resources/[exclusive]/hud/client-side/vehicle.lua"
+  },
+  {
+    "command": "Binds",
+    "file": "resources/vrp/client/gui.lua"
+  },
+  {
+    "command": "Cancel",
+    "file": "resources/vrp/client/gui.lua"
+  },
+  {
+    "command": "Chat",
+    "file": "resources/[exclusive]/chat/client-side/core.lua"
+  },
+  {
+    "command": "Crouch",
+    "file": "resources/vrp/client/gui.lua"
+  },
+  {
+    "command": "Engine",
+    "file": "resources/vrp/client/gui.lua"
+  },
+  {
+    "command": "HandsUp",
+    "file": "resources/vrp/client/gui.lua"
+  },
+  {
+    "command": "Inventory",
+    "file": "resources/[scripts]/inventory/client-side/core.lua"
+  },
+  {
+    "command": "Lock",
+    "file": "resources/vrp/client/gui.lua"
+  },
+  {
+    "command": "PauseBreak",
+    "file": "resources/[exclusive]/pause/client-side/core.lua"
+  },
+  {
+    "command": "Point",
+    "file": "resources/vrp/client/gui.lua"
+  },
+  {
+    "command": "SignalAlert",
+    "file": "resources/vrp/client/gui.lua"
+  },
+  {
+    "command": "Signalleft",
+    "file": "resources/vrp/client/gui.lua"
+  },
+  {
+    "command": "Signalright",
+    "file": "resources/vrp/client/gui.lua"
+  },
+  {
+    "command": "U",
+    "file": "resources/[exclusive]/request/client-side/core.lua"
+  },
+  {
+    "command": "Y",
+    "file": "resources/[exclusive]/request/client-side/core.lua"
+  },
+  {
+    "command": "addgoal",
+    "file": "resources/[scripts]/five_orgs_v2/server/modules/goals.lua"
+  },
+  {
+    "command": "addsom",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "addveh",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "adminFunctions",
+    "file": "resources/[scripts]/dynamic/client-side/core.lua"
+  },
+  {
+    "command": "ancorar",
+    "file": "resources/[scripts]/player/client-side/core.lua"
+  },
+  {
+    "command": "andar",
+    "file": "resources/vrp/client/gui.lua"
+  },
+  {
+    "command": "anuncio",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "aplicarpreset",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "ban",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "blacklist",
+    "file": "resources/[scripts]/five_orgs_v2/config.lua"
+  },
+  {
+    "command": "blips",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "bobcattest2",
+    "file": "resources/[addons]/[mapas]/mapsone/cl_bobcat.lua"
+  },
+  {
+    "command": "bucket",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "call",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "cam",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "car",
+    "file": "resources/[exclusive]/garages/server-side/core.lua"
+  },
+  {
+    "command": "cds",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "cds2",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "chamarmec",
+    "file": "resources/[exclusive]/socorromec/client.lua"
+  },
+  {
+    "command": "channel",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "check",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "cleanrec",
+    "file": "resources/[exclusive]/police/server-side/core.lua"
+  },
+  {
+    "command": "clearchest",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "clearinv",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "console",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "converterpreset",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "cr",
+    "file": "resources/[scripts]/player/client-side/core.lua"
+  },
+  {
+    "command": "createchesttarget",
+    "file": "resources/[scripts]/five_orgs_v2/server/modules/goals.lua"
+  },
+  {
+    "command": "custom",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "cycleproximity",
+    "file": "resources/[system]/pma-voice/client/commands.lua"
+  },
+  {
+    "command": "debug",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "debug",
+    "file": "resources/[scripts]/debug/server-side/core.lua"
+  },
+  {
+    "command": "debugStates",
+    "file": "resources/[scripts]/dynamic/client-side/core.lua"
+  },
+  {
+    "command": "debuggrupo",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "delete",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "delmesa",
+    "file": "resources/[scripts]/inventory/client-side/selldrugs.lua"
+  },
+  {
+    "command": "detonar",
+    "file": "resources/[addons]/[mapas]/mapsone/cl_bobcat.lua"
+  },
+  {
+    "command": "dj",
+    "file": "resources/[exclusive]/hidenfy/server.lua"
+  },
+  {
+    "command": "dm",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "dv",
+    "file": "resources/[exclusive]/garages/server-side/core.lua"
+  },
+  {
+    "command": "e",
+    "file": "resources/[scripts]/player/server-side/core.lua"
+  },
+  {
+    "command": "e2",
+    "file": "resources/[scripts]/player/server-side/core.lua"
+  },
+  {
+    "command": "e3",
+    "file": "resources/[scripts]/player/server-side/core.lua"
+  },
+  {
+    "command": "emergencyFunctions",
+    "file": "resources/[scripts]/dynamic/client-side/core.lua"
+  },
+  {
+    "command": "enterNotifys",
+    "file": "resources/[scripts]/notifycall/client-side/core.lua"
+  },
+  {
+    "command": "enterTencodes",
+    "file": "resources/[scripts]/tencode/client-side/core.lua"
+  },
+  {
+    "command": "exemplopreset",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "experience",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "extras",
+    "file": "resources/[scripts]/extras/client.lua"
+  },
+  {
+    "command": "fazerefem",
+    "file": "resources/[scripts]/refem/cl_takehostage.lua"
+  },
+  {
+    "command": "fix",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "fps",
+    "file": "resources/[scripts]/admin/client-side/core.lua"
+  },
+  {
+    "command": "fps",
+    "file": "resources/[scripts]/player/server-side/core.lua"
+  },
+  {
+    "command": "gemstone",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "generate",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "gg",
+    "file": "resources/vrp/modules/server.lua"
+  },
+  {
+    "command": "globalFunctions",
+    "file": "resources/[scripts]/dynamic/client-side/core.lua"
+  },
+  {
+    "command": "god",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "goda",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "group",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "hash",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "helicam",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "helicam_cycle_vision",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "helicam_toggle_marker",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "helipostals",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "helispotlight",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "hud",
+    "file": "resources/[exclusive]/hud/client-side/core.lua"
+  },
+  {
+    "command": "id",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "ids",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "instalar",
+    "file": "resources/[exclusive]/snp_cars/client/client.lua"
+  },
+  {
+    "command": "item",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "itemall",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "kick",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "kickall",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "kill",
+    "file": "resources/[scripts]/player/server-side/core.lua"
+  },
+  {
+    "command": "limbo",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "limparea",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "listarroupas",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "listchesttargets",
+    "file": "resources/[scripts]/five_orgs_v2/server/modules/goals.lua"
+  },
+  {
+    "command": "marcarlocalizacao",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "me",
+    "file": "resources/[scripts]/player/server-side/core.lua"
+  },
+  {
+    "command": "mesa",
+    "file": "resources/[scripts]/inventory/client-side/selldrugs.lua"
+  },
+  {
+    "command": "minhasroupas",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "money",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "nc",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "painel",
+    "file": "resources/[exclusive]/police/server-side/core.lua"
+  },
+  {
+    "command": "pararvenda",
+    "file": "resources/[scripts]/inventory/client-side/selldrugs.lua"
+  },
+  {
+    "command": "pon",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "prefem",
+    "file": "resources/[scripts]/refem/cl_takehostage.lua"
+  },
+  {
+    "command": "premiumveh",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "presetbombeiro",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "presetfeminino",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "presetmasculino",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "presetmecanico",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "presetmedico",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "presetpolicia",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "ptr",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "pzadd",
+    "file": "resources/[system]/PolyZone/creation/client/commands.lua"
+  },
+  {
+    "command": "pzcancel",
+    "file": "resources/[system]/PolyZone/creation/client/commands.lua"
+  },
+  {
+    "command": "pzcreate",
+    "file": "resources/[system]/PolyZone/creation/client/commands.lua"
+  },
+  {
+    "command": "pzfinish",
+    "file": "resources/[system]/PolyZone/creation/client/commands.lua"
+  },
+  {
+    "command": "pzlast",
+    "file": "resources/[system]/PolyZone/creation/client/commands.lua"
+  },
+  {
+    "command": "pzundo",
+    "file": "resources/[system]/PolyZone/creation/client/commands.lua"
+  },
+  {
+    "command": "radio",
+    "file": "resources/[scripts]/radio/client/core.lua"
+  },
+  {
+    "command": "rappel",
+    "file": "resources/[exclusive]/helicam/client.lua"
+  },
+  {
+    "command": "recarregarpainel",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "reloadgoals",
+    "file": "resources/[scripts]/five_orgs_v2/server/modules/goals.lua"
+  },
+  {
+    "command": "remap",
+    "file": "resources/[scripts]/notebook/client-side/core.lua"
+  },
+  {
+    "command": "remsom",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "remveh",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "reset",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "rojao",
+    "file": "resources/[exclusive]/rojao/client-side/core.lua"
+  },
+  {
+    "command": "samu",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "save",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "services",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "setfuel",
+    "file": "resources/[scripts]/admin/client-side/core.lua"
+  },
+  {
+    "command": "setvoiceintent",
+    "file": "resources/[system]/pma-voice/client/commands.lua"
+  },
+  {
+    "command": "simulatetime",
+    "file": "resources/[scripts]/five_orgs_v2/server/modules/ranking.lua"
+  },
+  {
+    "command": "simulatetime",
+    "file": "resources/[scripts]/five_orgs_v2/server/modules/ranking.lua"
+  },
+  {
+    "command": "simulatetime",
+    "file": "resources/[scripts]/five_orgs_v2/server/modules/ranking.lua"
+  },
+  {
+    "command": "skin",
+    "file": "resources/[scripts]/player/server-side/core.lua"
+  },
+  {
+    "command": "socorrohospital",
+    "file": "resources/[exclusive]/socorrohospital/client.lua"
+  },
+  {
+    "command": "socorromec",
+    "file": "resources/[exclusive]/socorromec/client.lua"
+  },
+  {
+    "command": "soltar",
+    "file": "resources/[exclusive]/police/server-side/core.lua"
+  },
+  {
+    "command": "som",
+    "file": "resources/[exclusive]/hidenfy/client.lua"
+  },
+  {
+    "command": "som",
+    "file": "resources/[exclusive]/hidenfy/server.lua"
+  },
+  {
+    "command": "sommodel",
+    "file": "resources/[exclusive]/hidenfy/server_model.lua"
+  },
+  {
+    "command": "somoff",
+    "file": "resources/[exclusive]/hidenfy/server.lua"
+  },
+  {
+    "command": "somon",
+    "file": "resources/[exclusive]/hidenfy/server.lua"
+  },
+  {
+    "command": "spectate",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "streamermode",
+    "file": "resources/[exclusive]/xsound/client/commands.lua"
+  },
+  {
+    "command": "syncgoals",
+    "file": "resources/[scripts]/five_orgs_v2/server/modules/goals.lua"
+  },
+  {
+    "command": "testarbotaovestir",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "testarfluxocompleto",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "testarpreset",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "testarpresetdireto",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "testarpresetpainel",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "testarpresetpainel",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "testarsalvamento",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "testarumpreset",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "testchest",
+    "file": "resources/[scripts]/five_orgs_v2/server/modules/goals.lua"
+  },
+  {
+    "command": "testranking",
+    "file": "resources/[scripts]/five_orgs_v2/server/modules/ranking.lua"
+  },
+  {
+    "command": "testranking",
+    "file": "resources/[scripts]/five_orgs_v2/server/modules/ranking.lua"
+  },
+  {
+    "command": "timeset",
+    "file": "resources/[exclusive]/hud/server-side/core.lua"
+  },
+  {
+    "command": "toggleFreeze",
+    "file": "resources/[scripts]/tencode/client-side/core.lua"
+  },
+  {
+    "command": "toggleRadar",
+    "file": "resources/[scripts]/tencode/client-side/core.lua"
+  },
+  {
+    "command": "tpcds",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "tpto",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "tptome",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "tpway",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "tuning",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "ugroups",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "unban",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "ungroup",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "unwl",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "usource",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "venderdroga",
+    "file": "resources/[scripts]/inventory/client-side/selldrugs.lua"
+  },
+  {
+    "command": "verificardados",
+    "file": "resources/[scripts]/five_orgs_v2/client/modules/actions.lua"
+  },
+  {
+    "command": "vips",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  },
+  {
+    "command": "volume",
+    "file": "resources/[exclusive]/hidenfy/client.lua"
+  },
+  {
+    "command": "volume",
+    "file": "resources/[system]/pma-voice/client/commands.lua"
+  },
+  {
+    "command": "vroupas2",
+    "file": "resources/[scripts]/dynamic/server-side/core.lua"
+  },
+  {
+    "command": "wall",
+    "file": "resources/[scripts]/wall/src/_s.lua"
+  },
+  {
+    "command": "wl",
+    "file": "resources/[scripts]/admin/server-side/core.lua"
+  }
+]

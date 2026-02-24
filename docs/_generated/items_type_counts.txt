@@ -1,0 +1,7 @@
+    376 Usável
+    253 Comum
+    106 Armamento
+     10 Munição
+      9 Throwing
+      8 Animal
+      1 Caixa

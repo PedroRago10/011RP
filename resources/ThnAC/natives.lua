@@ -1,0 +1,1 @@
+-- Compatibility stub for resources that still include @ThnAC/natives.lua.

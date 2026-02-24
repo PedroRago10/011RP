@@ -1,0 +1,230 @@
+[
+  {
+    "file": "resources/[exclusive]/adminmenu/web-source/aurora.html",
+    "title": "es771"
+  },
+  {
+    "file": "resources/[exclusive]/autoschool/web-side/index.html",
+    "title": "011RP | Autoescola"
+  },
+  {
+    "file": "resources/[exclusive]/bancada/web-side/index.html",
+    "title": "Bancada"
+  },
+  {
+    "file": "resources/[exclusive]/bank/web-side/index.html",
+    "title": "creative-bank"
+  },
+  {
+    "file": "resources/[exclusive]/barbershop/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[exclusive]/chat/web-side/index.html",
+    "title": "Santa Group - Chat"
+  },
+  {
+    "file": "resources/[exclusive]/crafting/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[exclusive]/garages/web-side/index.html",
+    "title": "Garagem"
+  },
+  {
+    "file": "resources/[exclusive]/helicam/html/index.html",
+    "title": "Helicam by Mads"
+  },
+  {
+    "file": "resources/[exclusive]/hidenfy/web/index.html",
+    "title": "011RP Music Player"
+  },
+  {
+    "file": "resources/[exclusive]/hookers/web-side/index.html",
+    "title": "SAWU_Hookers"
+  },
+  {
+    "file": "resources/[exclusive]/hud/web-side/index.html",
+    "title": "011RP | HUD"
+  },
+  {
+    "file": "resources/[exclusive]/initial/web-side/index.html",
+    "title": "011RP | Inicial"
+  },
+  {
+    "file": "resources/[exclusive]/nintendo/html/index.html",
+    "title": "S5 Market"
+  },
+  {
+    "file": "resources/[exclusive]/pause/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[exclusive]/pdm/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[exclusive]/police/web-side/index.html",
+    "title": "#bahamas"
+  },
+  {
+    "file": "resources/[exclusive]/request/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[exclusive]/rojao/web-side/index.html",
+    "title": "Fireworks Sound"
+  },
+  {
+    "file": "resources/[exclusive]/screenshot/dist/ui.html",
+    "title": "Screenshot Helper"
+  },
+  {
+    "file": "resources/[exclusive]/shortcuts/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[exclusive]/skinshop/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[exclusive]/smartphone-jobs/build/index.html",
+    "title": "Smartphone Jobs"
+  },
+  {
+    "file": "resources/[exclusive]/snp_cars/nui/index.html",
+    "title": "Level ZO"
+  },
+  {
+    "file": "resources/[exclusive]/spawn/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[exclusive]/survival/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[exclusive]/tattooshop/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[exclusive]/xsound/html/index.html",
+    "title": "xSound"
+  },
+  {
+    "file": "resources/[scripts]/atm/web-side/index.html",
+    "title": "ATM"
+  },
+  {
+    "file": "resources/[scripts]/chest/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/dynamic/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/engine/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/extras/nui/index.html",
+    "title": "Document"
+  },
+  {
+    "file": "resources/[scripts]/five_orgs_v2/web/build/index.html",
+    "title": "Painel_Orgs"
+  },
+  {
+    "file": "resources/[scripts]/hoverfy/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/inspect/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/inventory/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/keyboard/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/memory/web-side/index.html",
+    "title": "South Network"
+  },
+  {
+    "file": "resources/[scripts]/notebook/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/notepad/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/notify/web-side/index.html",
+    "title": "Notify"
+  },
+  {
+    "file": "resources/[scripts]/notifycall/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/notifyitens/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/ph-craft/html/index.html",
+    "title": "EVIDENCE MENU"
+  },
+  {
+    "file": "resources/[scripts]/races/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/revistar/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/shops/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/slotmachine/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/target/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/taskbar/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[scripts]/tencode/web-side/index.html",
+    "title": "Cidade Stars"
+  },
+  {
+    "file": "resources/[system]/loading/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[system]/pma-voice/ui/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/[system]/screenshot/dist/ui.html",
+    "title": "Screenshot Helper"
+  },
+  {
+    "file": "resources/[system]/sounds/web-side/index.html",
+    "title": "011RP | São Paulo"
+  },
+  {
+    "file": "resources/oxmysql/web/build/index.html",
+    "title": "Vite + Svelte + TS"
+  }
+]

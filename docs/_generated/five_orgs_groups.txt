@@ -1,0 +1,344 @@
+1BPChq
+3Pontes
+5Bocas
+Advogado
+Agente PF PoliciaFederal
+Aluno Csta Pmerj
+Aluno Csta Prf
+Aluno Sargento Pmerj
+Aluno Sargento Prf
+Aspirante a Oficial Pmerj
+Aspirante a Oficial Prf
+Aspirante à Oficial Exercito
+AutoSport
+Auxiliar de Papiloscopista Pcerj
+Bloods
+Borracheiro
+Bronze
+BurgerShot
+COT PoliciaFederal
+Cabo Bope
+Cabo Choque
+Cabo Core
+Cabo Exercito
+Cabo Pmerj
+Cabo Prf
+Cabo Recom
+Cadete
+Camara
+Capitão
+Capitão Bope
+Capitão Choque
+Capitão Core
+Capitão Exercito
+Capitão Pmerj
+Capitão Prf
+Capitão Recom
+Chapadao
+Chefe
+Choque
+CidadeAlta
+Comandante Geral Pmerj
+Comandante Geral Prf
+Conselheiro
+Core
+Coronel
+Coronel Bope
+Coronel Choque
+Coronel Core
+Coronel Exercito
+Coronel Pmerj
+Coronel Prf
+Coronel Recom
+Corporal
+Delegado
+Delegado Pcerj
+Delegado PoliciaFederal
+Desmanche01
+Diamante
+Dick
+Dip
+Diretor Hospital
+Dono 3Pontes
+Dono 5Bocas
+Dono AutoSport
+Dono Camara
+Dono Chapadao
+Dono CidadeAlta
+Dono Dick
+Dono EastCustoms
+Dono Fuba
+Dono Jacare
+Dono Jorgeturco
+Dono NovaHolanda
+Dono Pedreira
+Dono Penha
+Dono Serrinha
+Dono VJ
+Dono Vidigal
+Doutor
+EastCustoms
+Emergency
+Enfermeiro Hospital
+Escrivao PoliciaFederal
+Escrivão Pcerj
+Exercito
+Favela01
+Favela02
+Favela03
+Favela04
+Favela05
+Favela06
+Favela07
+Favela08
+Favela09
+Favela10
+Favela11
+Favela12
+Frente 3Pontes
+Frente 5Bocas
+Frente Camara
+Frente Chapadao
+Frente CidadeAlta
+Frente Dick
+Frente Fuba
+Frente Jacare
+Frente Jorgeturco
+Frente NovaHolanda
+Frente Pedreira
+Frente Penha
+Frente Serrinha
+Frente VJ
+Frente Vidigal
+Fuba
+General de Brigada Exercito
+General de Divisão Exercito
+General de Exército Exercito
+Gerente
+Gerente 3Pontes
+Gerente 5Bocas
+Gerente AutoSport
+Gerente Camara
+Gerente Chapadao
+Gerente CidadeAlta
+Gerente Dick
+Gerente EastCustoms
+Gerente Fuba
+Gerente Jacare
+Gerente Jorgeturco
+Gerente NovaHolanda
+Gerente Pedreira
+Gerente Penha
+Gerente Serrinha
+Gerente VJ
+Gerente Vidigal
+Hospital
+Investigador Pcerj
+Jacare
+Jorgeturco
+Juiz
+Juridic
+Lester
+Mafia
+Major Bope
+Major Choque
+Major Core
+Major Exercito
+Major Pmerj
+Major Prf
+Major Recom
+MecAuxilar AutoSport
+MecAuxilar EastCustoms
+Mecanica01
+Mecanica02
+Mecanico AutoSport
+Mecanico EastCustoms
+Mechanic
+Medico Hospital
+Membro
+Morador
+Médico
+Médico Legista Pcerj
+Mêcanico
+NovaHolanda
+Oficial
+Ouro
+Paramedic
+Paramedico Hospital
+Pcesp
+Pedreira
+Penha
+Perito Criminal Pcerj
+Perito Criminal PoliciaFederal
+Platina
+Pmesp
+Police
+Prata
+Premium
+Prf
+Prfe
+Primeiro Aluno Pmerj
+Primeiro Aluno Prf
+Primeiro Sargento Bope
+Primeiro Sargento Choque
+Primeiro Sargento Core
+Primeiro Sargento Exercito
+Primeiro Sargento Pmerj
+Primeiro Sargento Prf
+Primeiro Sargento Recom
+Primeiro Tenente Bope
+Primeiro Tenente Choque
+Primeiro Tenente Core
+Primeiro Tenente Exercito
+Primeiro Tenente Pmerj
+Primeiro Tenente Prf
+Primeiro Tenente Recom
+Promotor
+Qg01
+Qg02
+Radinho 3Pontes
+Radinho 5Bocas
+Radinho Camara
+Radinho Chapadao
+Radinho CidadeAlta
+Radinho Dick
+Radinho Fuba
+Radinho Jacare
+Radinho Jorgeturco
+Radinho NovaHolanda
+Radinho Pedreira
+Radinho Penha
+Radinho Serrinha
+Radinho VJ
+Radinho Vidigal
+Recom
+Recruta Exercito
+Restaurants
+Sargento
+Segundo Aluno Pmerj
+Segundo Aluno Prf
+Segundo Sargento Bope
+Segundo Sargento Choque
+Segundo Sargento Core
+Segundo Sargento Exercito
+Segundo Sargento Pmerj
+Segundo Sargento Prf
+Segundo Sargento Recom
+Segundo Tenente Bope
+Segundo Tenente Choque
+Segundo Tenente Core
+Segundo Tenente Exercito
+Segundo Tenente Pmerj
+Segundo Tenente Prf
+Segundo Tenente Recom
+Serrinha
+Soldado 3Pontes
+Soldado 5Bocas
+Soldado Bope
+Soldado Camara
+Soldado Chapadao
+Soldado Choque
+Soldado CidadeAlta
+Soldado Core
+Soldado Dick
+Soldado Exercito
+Soldado Fuba
+Soldado Jacare
+Soldado Jorgeturco
+Soldado NovaHolanda
+Soldado Pedreira
+Soldado Penha
+Soldado Pmerj
+Soldado Prf
+Soldado Recom
+Soldado Serrinha
+Soldado VJ
+Soldado Vidigal
+Spotify
+Sub Tenente Exercito
+Sub-Chefe
+Subtenente Bope
+Subtenente Choque
+Subtenente Core
+Subtenente Pmerj
+Subtenente Prf
+Subtenente Recom
+Tenente
+Tenente Coronel Bope
+Tenente Coronel Choque
+Tenente Coronel Core
+Tenente Coronel Exercito
+Tenente Coronel Pmerj
+Tenente Coronel Prf
+Tenente Coronel Recom
+Terceiro Aluno Pmerj
+Terceiro Aluno Prf
+Terceiro Sargento Bope
+Terceiro Sargento Choque
+Terceiro Sargento Core
+Terceiro Sargento Exercito
+Terceiro Sargento Pmerj
+Terceiro Sargento Prf
+Terceiro Sargento Recom
+Traficante
+Triads
+VJ
+Vagos
+Vanilla
+Vapo
+Vapor 3Pontes
+Vapor 5Bocas
+Vapor Camara
+Vapor Chapadao
+Vapor CidadeAlta
+Vapor Dick
+Vapor Fuba
+Vapor Jacare
+Vapor Jorgeturco
+Vapor NovaHolanda
+Vapor Pedreira
+Vapor Penha
+Vapor Serrinha
+Vapor VJ
+Vapor Vidigal
+Verificado
+Verify
+Vidigal
+Vip Apoiador
+Vip Aposentado
+Vip Baby
+Vip Barão
+Vip CLT
+Vip Chefão
+Vip Desempregado
+Vip Empreendedor
+Vip Gangster
+Vip Hospital
+Vip Imperial
+Vip Influencer
+Vip Mafia
+Vip Mecânica
+Vip Nobre
+Vip Police
+Vip Rei/Rainha
+Vip Royalty
+VipApoiador
+VipAposentado
+VipBaby
+VipBarao
+VipBooster
+VipCLT
+VipChefao
+VipDesempregado
+VipEmpreendedor
+VipGangster
+VipHeliVip
+VipHospital
+VipImperial
+VipInfluencer
+VipMafia
+VipMecanica
+VipNobre
+VipPolice
+VipRei/Rainha
+VipRoyalty

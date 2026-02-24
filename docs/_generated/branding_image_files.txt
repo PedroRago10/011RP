@@ -1,0 +1,27 @@
+/mnt/c/Users/Pedro/Documents/011RP/artifacts/citizen/system_resources/monitor/web/public/img/favicon_default.png
+/mnt/c/Users/Pedro/Documents/011RP/artifacts/citizen/system_resources/monitor/web/public/img/favicon_offline.png
+/mnt/c/Users/Pedro/Documents/011RP/artifacts/citizen/system_resources/monitor/web/public/img/favicon_online.png
+/mnt/c/Users/Pedro/Documents/011RP/artifacts/citizen/system_resources/monitor/web/public/img/favicon_partial.png
+/mnt/c/Users/Pedro/Documents/011RP/logo.png
+/mnt/c/Users/Pedro/Documents/011RP/novas logos e icones/icone.png
+/mnt/c/Users/Pedro/Documents/011RP/novas logos e icones/icone_server.png
+/mnt/c/Users/Pedro/Documents/011RP/novas logos e icones/logo.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[exclusive]/bank/web-side/img/logo.1e248e6d.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[exclusive]/bennys/web-side/imgs/logo.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[exclusive]/hidenfy/web/logo.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[exclusive]/hud/web-side/assets/logo.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[exclusive]/nintendo/html/images/icon.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[exclusive]/police/web-side/images/logo.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[exclusive]/ponto/web-side/img/icon.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[exclusive]/smartphone/assets/apps/casinoLogo.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[exclusive]/smartphone/assets/apps/tinderlogo.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[exclusive]/smartphone/assets/apps/twitterlogo.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[exclusive]/smartphone/assets/favicon.ico
+/mnt/c/Users/Pedro/Documents/011RP/resources/[scripts]/atm/web-side/assets/images/logo.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[scripts]/five_orgs_v2/web/build/assets/logo-BQURdZUq.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[scripts]/five_orgs_v2/web/build/images/logo.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[scripts]/five_orgs_v2/web/build/images/logo2.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[scripts]/ph-craft/html/itemimages/anticoncepcional.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[scripts]/ph-craft/html/itemimages/anticongelante.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[scripts]/ph-craft/html/itemimages/logo.png
+/mnt/c/Users/Pedro/Documents/011RP/resources/[system]/loading/web-side/logo.png

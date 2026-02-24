@@ -1,0 +1,32 @@
+# Runtime / cache
+cache/
+artifacts/
+txData/
+
+# Logs / dumps
+*.log
+*.dmp
+boot-test*.log
+
+# Local tool state
+.replxx_history
+imgui.ini
+
+# Local secrets (use config.example.cfg)
+config.cfg
+server.cfg
+.env
+.env.*
+
+# Archives / backups not required to run
+*.rar
+*.zip
+*.7z
+
+# Heavy runtime assets (use seed zip/rsync, not Git)
+resources/**/stream/
+resources/**/*.mp4
+
+# OS
+.DS_Store
+Thumbs.db

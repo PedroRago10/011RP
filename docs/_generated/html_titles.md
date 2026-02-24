@@ -1,0 +1,59 @@
+# HTML Titles
+
+- `resources/[exclusive]/adminmenu/web-source/aurora.html` -> `es771`
+- `resources/[exclusive]/autoschool/web-side/index.html` -> `011RP | Autoescola`
+- `resources/[exclusive]/bancada/web-side/index.html` -> `Bancada`
+- `resources/[exclusive]/bank/web-side/index.html` -> `creative-bank`
+- `resources/[exclusive]/barbershop/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[exclusive]/chat/web-side/index.html` -> `Santa Group - Chat`
+- `resources/[exclusive]/crafting/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[exclusive]/garages/web-side/index.html` -> `Garagem`
+- `resources/[exclusive]/helicam/html/index.html` -> `Helicam by Mads`
+- `resources/[exclusive]/hidenfy/web/index.html` -> `011RP Music Player`
+- `resources/[exclusive]/hookers/web-side/index.html` -> `SAWU_Hookers`
+- `resources/[exclusive]/hud/web-side/index.html` -> `011RP | HUD`
+- `resources/[exclusive]/initial/web-side/index.html` -> `011RP | Inicial`
+- `resources/[exclusive]/nintendo/html/index.html` -> `S5 Market`
+- `resources/[exclusive]/pause/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[exclusive]/pdm/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[exclusive]/police/web-side/index.html` -> `#bahamas`
+- `resources/[exclusive]/request/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[exclusive]/rojao/web-side/index.html` -> `Fireworks Sound`
+- `resources/[exclusive]/screenshot/dist/ui.html` -> `Screenshot Helper`
+- `resources/[exclusive]/shortcuts/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[exclusive]/skinshop/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[exclusive]/smartphone-jobs/build/index.html` -> `Smartphone Jobs`
+- `resources/[exclusive]/snp_cars/nui/index.html` -> `Level ZO`
+- `resources/[exclusive]/spawn/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[exclusive]/survival/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[exclusive]/tattooshop/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[exclusive]/xsound/html/index.html` -> `xSound`
+- `resources/[scripts]/atm/web-side/index.html` -> `ATM`
+- `resources/[scripts]/chest/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/dynamic/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/engine/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/extras/nui/index.html` -> `Document`
+- `resources/[scripts]/five_orgs_v2/web/build/index.html` -> `Painel_Orgs`
+- `resources/[scripts]/hoverfy/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/inspect/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/inventory/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/keyboard/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/memory/web-side/index.html` -> `South Network`
+- `resources/[scripts]/notebook/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/notepad/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/notify/web-side/index.html` -> `Notify`
+- `resources/[scripts]/notifycall/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/notifyitens/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/ph-craft/html/index.html` -> `EVIDENCE MENU`
+- `resources/[scripts]/races/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/revistar/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/shops/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/slotmachine/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/target/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/taskbar/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[scripts]/tencode/web-side/index.html` -> `Cidade Stars`
+- `resources/[system]/loading/web-side/index.html` -> `011RP | São Paulo`
+- `resources/[system]/pma-voice/ui/index.html` -> `011RP | São Paulo`
+- `resources/[system]/screenshot/dist/ui.html` -> `Screenshot Helper`
+- `resources/[system]/sounds/web-side/index.html` -> `011RP | São Paulo`
+- `resources/oxmysql/web/build/index.html` -> `Vite + Svelte + TS`

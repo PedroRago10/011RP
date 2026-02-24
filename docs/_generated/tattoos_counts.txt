@@ -1,0 +1,14 @@
+Feminino/hair=36
+Feminino/head=21
+Feminino/leftarm=77
+Feminino/leftleg=36
+Feminino/rightarm=75
+Feminino/rightleg=27
+Feminino/torso=215
+Masculino/hair=37
+Masculino/head=24
+Masculino/leftarm=78
+Masculino/leftleg=36
+Masculino/rightarm=74
+Masculino/rightleg=26
+Masculino/torso=204

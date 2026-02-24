@@ -1,0 +1,216 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.cdnfonts.com/css/hero-new" rel="stylesheet">
+    <script src="./svgInject/svgInject.js"></script>
+    <title>011RP | HUD</title>
+    <link rel="stylesheet" type="text/css" href="./loadingBar/loadingBar.css" />
+    <script type="text/javascript" src="./loadingBar/loadingBar.js"></script>
+</head>
+
+<body oncontextmenu="return false">
+    <div id="root">
+        <img src="assets/logo.png" style="animation: guitrotation 20s ease-out infinite;" alt="Image Logo" id="logo">
+        <main style="visibility: hidden;">
+            <header id="header">
+
+                
+
+                <div class="col">
+
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1.6rem" height="1.6rem" viewBox="0 0 512 512"><path fill="#FFF" d="M256 0a256 256 0 1 1 0 512a256 256 0 1 1 0-512m-24 120v136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24"/></svg>
+                        <span id="value_hour">10:30</span>
+                    </div>
+
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1.8rem" height="1.8rem" viewBox="0 0 24 24">
+                            <path fill="#FFF" d="M4.878 3.003h14.254a1 1 0 0 1 .809.412l3.822 5.256a.5.5 0 0 1-.037.633l-11.354 12.3a.5.5 0 0 1-.735 0L.283 9.305a.5.5 0 0 1-.037-.633l3.823-5.256a1 1 0 0 1 .809-.412"/>
+                        </svg>
+                        <span id="value_diamond">0</span>
+                    </div>
+
+
+                    <div>
+                        <svg width="1.6rem" height="1.6rem" viewBox="0 0 16 16" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <mask id="mask0_10_40" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
+                                width="16" height="16">
+                                <path
+                                    d="M8.375 6.95833C8.70057 6.95833 9.02295 6.89421 9.32374 6.76962C9.62452 6.64503 9.89782 6.46241 10.128 6.2322C10.3582 6.00199 10.5409 5.72869 10.6655 5.4279C10.79 5.12712 10.8542 4.80474 10.8542 4.47917C10.8542 4.1536 10.79 3.83122 10.6655 3.53043C10.5409 3.22964 10.3582 2.95634 10.128 2.72613C9.89782 2.49592 9.62452 2.31331 9.32374 2.18872C9.02295 2.06413 8.70057 2 8.375 2C7.71748 2 7.0869 2.2612 6.62196 2.72613C6.15703 3.19107 5.89583 3.82165 5.89583 4.47917C5.89583 5.13668 6.15703 5.76727 6.62196 6.2322C7.0869 6.69714 7.71748 6.95833 8.375 6.95833ZM2 14.325V14.75H14.75V14.325C14.75 12.7383 14.75 11.945 14.4412 11.3387C14.1695 10.8056 13.7361 10.3721 13.203 10.1005C12.5967 9.79167 11.8033 9.79167 10.2167 9.79167H6.53333C4.94667 9.79167 4.15333 9.79167 3.547 10.1005C3.0139 10.3721 2.58047 10.8056 2.30883 11.3387C2 11.945 2 12.7383 2 14.325Z"
+                                    fill="white" stroke="white" stroke-width="2.08333" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </mask>
+                            <g mask="url(#mask0_10_40)">
+                                <path d="M-0.125031 -0.125122H16.875V16.8749H-0.125031V-0.125122Z" fill="#FFF" />
+                            </g>
+                        </svg>
+                        
+                        <span id="value_userId">071</span>
+                    </div>
+
+                </div>
+
+                <div class="col">
+                    <div>
+                        <svg class="micIcon" width="1.8rem" height="1.8rem" viewBox="0 0 9 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8.8282 6.35719H8.82871V3.91378C8.82597 3.74505 8.75702 3.58416 8.63673 3.46581C8.51643 3.34746 8.35444 3.28113 8.18569 3.28113C8.01694 3.28113 7.85495 3.34746 7.73465 3.46581C7.61436 3.58416 7.54541 3.74505 7.54267 3.91378V6.3373C7.54267 8.01775 6.18046 9.37979 4.50001 9.37979C2.81956 9.37979 1.45735 8.01758 1.45735 6.3373V3.91378C1.4546 3.74505 1.38565 3.58416 1.26536 3.46581C1.14506 3.34746 0.983073 3.28113 0.81432 3.28113C0.645568 3.28113 0.483577 3.34746 0.363284 3.46581C0.242992 3.58416 0.174039 3.74505 0.171295 3.91378V6.35719H0.171805C0.181665 8.52027 1.77779 10.3085 3.85706 10.6182V11.5427H1.58264V11.5432C1.41481 11.5471 1.25516 11.6165 1.13783 11.7365C1.0205 11.8566 0.954815 12.0178 0.954815 12.1856C0.954815 12.3535 1.0205 12.5147 1.13783 12.6348C1.25516 12.7548 1.41481 12.8242 1.58264 12.8281V12.8286H7.41193C7.58245 12.8286 7.74599 12.7608 7.86656 12.6403C7.98714 12.5197 8.05488 12.3562 8.05488 12.1856C8.05488 12.0151 7.98714 11.8516 7.86656 11.731C7.74599 11.6104 7.58245 11.5427 7.41193 11.5427H5.14295V10.6182C7.22222 10.3085 8.81851 8.52027 8.8282 6.35719Z" fill="#FFF"></path>
+                            <path d="M2.32163 6.31995C2.32163 7.52491 3.29828 8.50156 4.50324 8.50156C5.70803 8.50156 6.68451 7.52474 6.68451 6.31995C6.68451 6.30363 6.68247 6.28799 6.68213 6.27184H6.69114V2.30472H6.68213C6.65612 1.12237 5.69171 0.171387 4.50324 0.171387C3.3146 0.171387 2.35002 1.12237 2.32401 2.30472H2.31517V6.27184H2.32401C2.32384 6.28799 2.32163 6.30363 2.32163 6.31995Z" fill="#FFF"></path>
+                        </svg>
+                        <span id="playerMic">Sussurrando</span>
+                    </div>
+                    <div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="1.8rem" height="1.8rem" viewBox="0 0 24 24">
+                            <path fill="#FFF" d="M9.5 7.5v3h5v-3zM8.75 1a.75.75 0 0 1 .75.75V3h7.25A2.25 2.25 0 0 1 19 5.25V14a.75.75 0 0 1-.199.509l-1.301 1.41v3.831A2.25 2.25 0 0 1 15.25 22H8.751a2.25 2.25 0 0 1-2.25-2.25v-3.832L5.2 14.508A.75.75 0 0 1 5 14V5.25A2.25 2.25 0 0 1 7.25 3H8V1.75A.75.75 0 0 1 8.75 1M8 6.75v4.5c0 .414.336.75.75.75h6.5a.75.75 0 0 0 .75-.75v-4.5a.75.75 0 0 0-.75-.75h-6.5a.75.75 0 0 0-.75.75m1.5 8c0 .414.336.75.75.75h3.5a.75.75 0 0 0 0-1.5h-3.5a.75.75 0 0 0-.75.75"/>
+                        </svg>
+                        <span id="value_mhz">Offline</span>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="2rem" height="2rem" viewBox="0 0 24 24">
+                        <path fill="#FFF" d="M12 11.5A2.5 2.5 0 0 1 9.5 9A2.5 2.5 0 0 1 12 6.5A2.5 2.5 0 0 1 14.5 9a2.5 2.5 0 0 1-2.5 2.5M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7"/>
+                    </svg>
+                    <div class="column">
+                        <h2 id="value_location"></h2>
+                        <p id="value_crossing"></p>
+                    </div>
+                </div>
+
+                <div class="col bullets" style="display: none;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" viewBox="0 0 25 25" fill="none">
+						<path d="M14.6274 22.9608H10.5489V21.9412H14.6274V22.9608ZM13.6077 10.7255V7.66666H11.5685V10.7255L10.5489 12.2549V20.9216H14.6274V12.2549L13.6077 10.7255ZM12.5881 2.56862C12.5881 2.56862 11.5685 3.58823 11.5685 5.62744V6.64705H13.6077V5.62744C13.6077 5.62744 13.6077 3.58823 12.5881 2.56862ZM8.50971 22.9608H4.43127V21.9412H8.50971V22.9608ZM7.4901 10.7255V7.66666H5.45088V10.7255L4.43127 12.2549V20.9216H8.50971V12.2549L7.4901 10.7255ZM6.47049 2.56862C6.47049 2.56862 5.45088 3.58823 5.45088 5.62744V6.64705H7.4901V5.62744C7.4901 5.62744 7.4901 3.58823 6.47049 2.56862ZM20.745 22.9608H16.6666V21.9412H20.745V22.9608ZM19.7254 10.7255V7.66666H17.6862V10.7255L16.6666 12.2549V20.9216H20.745V12.2549L19.7254 10.7255ZM18.7058 2.56862C18.7058 2.56862 17.6862 3.58823 17.6862 5.62744V6.64705H19.7254V5.62744C19.7254 5.62744 19.7254 3.58823 18.7058 2.56862Z" fill="white"/>
+					</svg>
+                    <h2 id="value_bullets">0/000</h2>
+                </div>
+
+
+                <div class="col stars">
+                    <svg width="1.7rem" height="1.6rem" viewBox="0 0 17 16" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M8.5 12.8589L13.753 16L12.359 10.08L17 6.09684L10.8885 5.58316L8.5 0L6.1115 5.58316L0 6.09684L4.641 10.08L3.247 16L8.5 12.8589Z"
+                            fill="#727070" fill-opacity="0.29" />
+                    </svg>
+                    <svg width="1.7rem" height="1.6rem" viewBox="0 0 17 16" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M8.5 12.8589L13.753 16L12.359 10.08L17 6.09684L10.8885 5.58316L8.5 0L6.1115 5.58316L0 6.09684L4.641 10.08L3.247 16L8.5 12.8589Z"
+                            fill="#727070" fill-opacity="0.29" />
+                    </svg>
+                    <svg width="1.7rem" height="1.6rem" viewBox="0 0 17 16" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M8.5 12.8589L13.753 16L12.359 10.08L17 6.09684L10.8885 5.58316L8.5 0L6.1115 5.58316L0 6.09684L4.641 10.08L3.247 16L8.5 12.8589Z"
+                            fill="#727070" fill-opacity="0.29" />
+                    </svg>
+                    <svg width="1.7rem" height="1.6rem" viewBox="0 0 17 16" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M8.5 12.8589L13.753 16L12.359 10.08L17 6.09684L10.8885 5.58316L8.5 0L6.1115 5.58316L0 6.09684L4.641 10.08L3.247 16L8.5 12.8589Z"
+                            fill="#727070" fill-opacity="0.29" />
+                    </svg>
+                    <svg width="1.7rem" height="1.6rem" viewBox="0 0 17 16" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M8.5 12.8589L13.753 16L12.359 10.08L17 6.09684L10.8885 5.58316L8.5 0L6.1115 5.58316L0 6.09684L4.641 10.08L3.247 16L8.5 12.8589Z"
+                            fill="#727070" fill-opacity="0.29" />
+                    </svg>
+                </div>
+               
+            </header>
+            
+            <div id="vehicleContainer">
+                <div id="fuel">
+                    <div>
+                        <div id="fuelContainer" class="ldBar" data-value="100" data-type="stroke" data-stroke-width="3" data-stroke-trail-width="0"
+                            data-trail-fill="transparent" data-stroke="#FC2F2F"
+                            data-path="M13.9496 116.353C0.298554 89.9702 -0.0432411 59.2402 1.79857 47.4703C4.79855 20.4702 13.595 5.38594 17.2845 0.266257">
+                        </div>
+                        <div class="ldBar fuelBg" data-value="100" data-type="stroke" data-stroke-dir="reverse"
+                            data-stroke-width="3" data-stroke-trail-width="0" data-trail-fill="transparent"
+                            data-stroke="#1B1919"
+                            data-path="M13.9496 116.353C0.298554 89.9702 -0.0432411 59.2402 1.79857 47.4703C4.79855 20.4702 13.595 5.38594 17.2845 0.266257">
+                        </div>
+                    </div>
+                    <img src="./assets/icons/fuel.png" alt="Fuel Icon" id="icon">
+                </div>
+
+                <div id="velocimeter">
+                    <div class="centerInfos">
+                        <h2 id="kmValue">
+                            <span>00</span>1
+                        </h2>
+                        <p>KM/H</p>
+
+                        <div class="ldBar" id="nosValue" data-fill-background="#48A7FF" data-value="0"
+                            data-fill-dir="ltr" data-type="fill" data-img="./assets/svgs/nosLogo.svg"></div>
+
+                        <div class="row">
+                            <img src="./assets/icons/seat.svg" id="SeatBelt" class="rowCarItem" alt="Seat Belt">
+                            <img src="./assets/icons/lock.svg" id="lockIcon" class="rowCarItem" alt="Lock Icon">
+                            <img src="./assets/icons/engine.svg" id="engineCar" class="rowCarItem active green"
+                                alt="Engine Car">
+                        </div>
+                    </div>
+
+                    <div id="kmVelocimeter" class="ldBar" data-value="0" data-type="stroke" data-stroke-dir="reverse"
+                        data-stroke-width="5" data-stroke-trail-width="0" data-trail-fill="#0F2438"
+                        data-stroke="data:ldbar/res,gradient(0,1,#48A7FF,#0085FF)"
+                        data-path="M246.705 199.71C247.262 200.037 247.98 199.851 248.302 199.29C259.782 179.323 265.883 156.711 265.998 133.666C266.116 110.231 260.039 87.1813 248.383 66.8502C236.727 46.5191 219.906 29.6289 199.623 17.8896C179.34 6.15031 156.315 -0.021164 132.88 5.45143e-05C109.444 0.021273 86.4307 6.23443 66.1689 18.0104C45.9071 29.7864 29.1166 46.7071 17.4975 67.0593C5.87842 87.4114 -0.156745 110.472 0.00309348 133.907C0.16027 156.952 6.30232 179.553 17.818 199.499C18.1411 200.059 18.8592 200.244 19.4161 199.916V199.916C19.973 199.588 20.1579 198.87 19.8348 198.311C8.52848 178.72 2.49815 156.523 2.34378 133.891C2.18676 110.869 8.11571 88.2138 19.5303 68.2198C30.9449 48.2258 47.4399 31.6029 67.3451 20.0342C87.2503 8.46545 109.859 2.36164 132.882 2.3408C155.905 2.31995 178.524 8.38281 198.45 19.9155C218.376 31.4482 234.901 48.0412 246.352 68.0144C257.803 87.9877 263.773 110.632 263.658 133.655C263.544 156.287 257.554 178.495 246.283 198.106C245.961 198.666 246.147 199.383 246.705 199.71V199.71Z">
+                    </div>
+
+                    <img src="./assets/svgs/velocimeterBg.svg" alt="velocimeter Background"
+                        onerror="SVGInject.err(this)" onload="SVGInject(this)" id="velocimeterBg">
+                </div>
+            </div>
+
+            <div id="playerInfos">
+                <div class="heart">
+                    <svg>
+                        <circle r="15.5" style="stroke: #fc2f2f3d;"></circle>
+                        <circle r="15.5" id="heartValue"></circle>
+                    </svg>
+                    <img src="./assets/hearth.png">
+                </div>
+                <div class="armour">
+                    <svg>
+                        <circle r="15.5" style="stroke: #48a7ff49;"></circle>
+                        <circle r="15.5" id="armourValue"></circle>
+                    </svg>
+                    <img src="./assets/armour.png">
+                </div>
+                <div class="hunger">
+                    <svg>
+                        <circle r="15.5" style="stroke: #faba4c48;"></circle>
+                        <circle r="15.5" id="hungerValue"></circle>
+                    </svg>
+                    <img src="./assets/hunger.png">
+                </div>
+                <div class="thirst">
+                    <svg>
+                        <circle r="15.5" style="stroke: #48ddff49;"></circle>
+                        <circle r="15.5" id="thirstValue"></circle>
+                    </svg>
+                    <img src="./assets/thirst.png">
+                </div>
+
+                <div class="stress" style="display: none;">
+                    <svg>
+                        <circle r="15.5" style="stroke: #fccad546;"></circle>
+                        <circle r="15.5" id="stressValue"></circle>
+                    </svg>
+                    <img src="./assets/stress.png" style="width: 1.8rem;height: 1.8rem;">
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="./js/script.js" defer></script>
+</body>
+
+</html>
