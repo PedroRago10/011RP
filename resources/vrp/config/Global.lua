@@ -3,6 +3,7 @@
 -----------------------------------------------------------------------------------------------------------------------------------------
 UsableF7 = true
 Whitelisted = true
+UseDiscordWhitelistCard = false -- false = libera automaticamente no primeiro login; true = exige integração/cartão do Discord
 CombatLogMinutes = 3
 Cooldown = 120000
 SalarySeconds = 1800

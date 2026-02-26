@@ -292,6 +292,22 @@ AddEventHandler("Queue:Connecting", function(source, identifiers, deferrals, nam
                 if Account and Account.whitelist then
                     deferrals.done()
                 else
+                    if not UseDiscordWhitelistCard then
+                        if not Account then
+                            vRP.Query("accounts/newAccount",{ license = Identity })
+                            Account = vRP.Account(Identity)
+                        end
+
+                        if Account then
+                            if not Account.whitelist then
+                                vRP.Query("accounts/updateWhitelist",{ id = Account.id, whitelist = 1 })
+                            end
+
+                            deferrals.done()
+                        else
+                            deferrals.done("Não foi possível criar sua conta, tente novamente.")
+                        end
+                    else
                     local Card = {
                         ["$schema"] = "http://adaptivecards.io/schemas/adaptive-card.json",
                         ["type"] = "AdaptiveCard",
@@ -495,6 +511,7 @@ AddEventHandler("Queue:Connecting", function(source, identifiers, deferrals, nam
                         Card["body"][2]["items"][5]["actions"][1]["title"] = 'SEU TOKEN '..Account.id
                     end
                     deferrals.presentCard(Card, CardCallback)
+                    end
                 end
             else
                 deferrals.done()
